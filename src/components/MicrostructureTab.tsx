@@ -8,6 +8,7 @@ import {
   simulateOrderbookSlippage,
 } from '../lib/quant';
 import { CandlestickRegimeChart, DepthChart } from './Charts';
+import { DepthSlippageAnalyzerCard } from './DepthSlippageAnalyzerCard';
 
 interface Props {
   markets: EnrichedMarket[];
@@ -191,6 +192,11 @@ export const MicrostructureTab: React.FC<Props> = ({
           <DepthChart
             bids={orderbook?.bids ?? []}
             asks={orderbook?.asks ?? []}
+            pricePrecision={pxPrec}
+          />
+          <DepthSlippageAnalyzerCard
+            symbol={selectedMarket?.symbol ?? 'BTC-USD'}
+            orderbook={orderbook}
             pricePrecision={pxPrec}
           />
         </div>
