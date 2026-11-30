@@ -1,19 +1,26 @@
 {
   "schemaVersion": "1.3.0",
   "source": "SoSoValue OpenAPI v1 (Live Verified Snapshot)",
-  "fetchedAt": "2026-11-27T03:56:33.476Z",
-  "fetchedDateUtc": "2026-11-27",
+  "fetchedAt": "2026-11-30T14:47:12.055Z",
+  "fetchedDateUtc": "2026-11-30",
   "endpointsVerified": 24,
   "marketOverview": {
-    "totalMarketCap": 2103261112595.9119,
-    "totalMarketCapChangePct": 0.99060986,
-    "totalVolume24h": 51413379239.73,
-    "ethGasGwei": 0.053809293,
-    "btcGasSatVb": 0.13,
-    "asOf": 1795751778531
+    "totalMarketCap": 2039159885732.6946,
+    "totalMarketCapChangePct": -0.86631746,
+    "totalVolume24h": 58793699369.31,
+    "ethGasGwei": 0.819063498,
+    "btcGasSatVb": 1.56,
+    "asOf": 1796050029628
   },
   "etfFlows": {
     "BTC": [
+      {
+        "date": "2026-11-27",
+        "totalNetInflow": -389031583.7700002,
+        "totalValueTraded": 2037421588,
+        "totalNetAssets": 71338635414.8244,
+        "cumNetInflow": 51199927856.308
+      },
       {
         "date": "2026-11-25",
         "totalNetInflow": -453119620.9600002,
@@ -139,30 +146,16 @@
         "totalValueTraded": 1991815926.5,
         "totalNetAssets": 98124458163.02667,
         "cumNetInflow": 56581656317.208
-      },
-      {
-        "date": "2026-10-30",
-        "totalNetInflow": -643330345.885,
-        "totalValueTraded": 6350689995,
-        "totalNetAssets": 98139977651.38004,
-        "cumNetInflow": 56980273670.608
-      },
-      {
-        "date": "2026-10-29",
-        "totalNetInflow": 17071922.455000002,
-        "totalValueTraded": 2108990154.7,
-        "totalNetAssets": 104268166683.82224,
-        "cumNetInflow": 57623604016.493
-      },
-      {
-        "date": "2026-10-28",
-        "totalNetInflow": 137330298.95,
-        "totalValueTraded": 1261862561.5,
-        "totalNetAssets": 104876683004.63847,
-        "cumNetInflow": 57606532094.037994
       }
     ],
     "ETH": [
+      {
+        "date": "2026-11-27",
+        "totalNetInflow": -69271003.275,
+        "totalValueTraded": 324519364.8,
+        "totalNetAssets": 8701595218.2192,
+        "cumNetInflow": 10922637545.84585
+      },
       {
         "date": "2026-11-25",
         "totalNetInflow": -68510462.4,
@@ -295,30 +288,16 @@
         "totalValueTraded": 577785488.1,
         "totalNetAssets": 13182615518.73308,
         "cumNetInflow": 12147908889.16085
-      },
-      {
-        "date": "2026-10-30",
-        "totalNetInflow": -155847133.1,
-        "totalValueTraded": 847957674.9,
-        "totalNetAssets": 13223622940.533838,
-        "cumNetInflow": 12287704258.97085
-      },
-      {
-        "date": "2026-10-29",
-        "totalNetInflow": -105480897.65999988,
-        "totalValueTraded": 711579717.6,
-        "totalNetAssets": 13983520088.55604,
-        "cumNetInflow": 12443551392.07085
-      },
-      {
-        "date": "2026-10-28",
-        "totalNetInflow": -21411413.040000007,
-        "totalValueTraded": 480717198.8,
-        "totalNetAssets": 14272769497.65628,
-        "cumNetInflow": 12549032289.73085
       }
     ],
     "SOL": [
+      {
+        "date": "2026-11-27",
+        "totalNetInflow": -871696,
+        "totalValueTraded": 30218345.42,
+        "totalNetAssets": 1022333454.484,
+        "cumNetInflow": 1410792384.049
+      },
       {
         "date": "2026-11-25",
         "totalNetInflow": 0,
@@ -416,16 +395,16 @@
         "totalValueTraded": 28045845.21,
         "totalNetAssets": 1308331657.987,
         "cumNetInflow": 1442415207.469
-      },
-      {
-        "date": "2026-11-05",
-        "totalNetInflow": -1176077.2,
-        "totalValueTraded": 57287532.62,
-        "totalNetAssets": 1332537763.2319999,
-        "cumNetInflow": 1467491189.099
       }
     ],
     "XRP": [
+      {
+        "date": "2026-11-27",
+        "totalNetInflow": 5397740.04,
+        "totalValueTraded": 12194577.23,
+        "totalNetAssets": 1061214384.26,
+        "cumNetInflow": 1784972084.58
+      },
       {
         "date": "2026-11-25",
         "totalNetInflow": 4067889.6,
@@ -523,13 +502,6 @@
         "totalValueTraded": 22048300.88,
         "totalNetAssets": 1342955151.2,
         "cumNetInflow": 1808229752.65
-      },
-      {
-        "date": "2026-11-05",
-        "totalNetInflow": 0,
-        "totalValueTraded": 22300189.11,
-        "totalNetAssets": 1413226369.07,
-        "cumNetInflow": 1808229752.65
       }
     ]
   },
@@ -595,18 +567,18 @@
       "exchange": "NYSE"
     }
   ],
-  "btcEtfFlowZScore": -0.76,
-  "ethEtfFlowZScore": 0.06,
+  "btcEtfFlowZScore": -0.44,
+  "ethEtfFlowZScore": -0.02,
   "ssiIndices": [
     {
       "ticker": "ssiDeFi",
-      "price": 6.317833394237,
-      "changePct24h": 0.0439,
-      "roi7d": -0.1206,
-      "roi1m": -0.2407,
-      "roi3m": -0.09,
-      "roi1y": -0.0437,
-      "ytd": 0.2112,
+      "price": 6.1231128269,
+      "changePct24h": -0.006,
+      "roi7d": -0.1477,
+      "roi1m": -0.2641,
+      "roi3m": -0.1181,
+      "roi1y": -0.0732,
+      "ytd": 0.1738,
       "constituents": [
         {
           "symbol": "pancakeswap",
@@ -652,53 +624,53 @@
     },
     {
       "ticker": "ssiAI",
-      "price": 3.67520362751,
-      "changePct24h": 0.022,
-      "roi7d": 0.0384,
-      "roi1m": -0.181,
-      "roi3m": 0.0411,
-      "roi1y": -0.451,
-      "ytd": -0.1882
+      "price": 3.479326977265,
+      "changePct24h": -0.0282,
+      "roi7d": -0.017,
+      "roi1m": -0.2246,
+      "roi3m": -0.0144,
+      "roi1y": -0.4802,
+      "ytd": -0.2315
     },
     {
       "ticker": "ssiRWA",
-      "price": 3.764850603805,
-      "changePct24h": 0.0438,
-      "roi7d": -0.1989,
-      "roi1m": -0.3513,
-      "roi3m": -0.2246,
-      "roi1y": -0.3896,
-      "ytd": -0.2446
+      "price": 3.669824164503,
+      "changePct24h": 0.0135,
+      "roi7d": -0.2191,
+      "roi1m": -0.3677,
+      "roi3m": -0.2441,
+      "roi1y": -0.405,
+      "ytd": -0.2637
     },
     {
       "ticker": "ssiCeFi",
-      "price": 17.6245941859,
-      "changePct24h": 0.0066,
-      "roi7d": -0.17,
-      "roi1m": -0.2348,
-      "roi3m": -0.1492,
-      "roi1y": -0.4188,
-      "ytd": -0.3632
+      "price": 17.303648857779,
+      "changePct24h": -0.0027,
+      "roi7d": -0.1851,
+      "roi1m": -0.2487,
+      "roi3m": -0.1647,
+      "roi1y": -0.4294,
+      "ytd": -0.3748
     },
     {
       "ticker": "ssiLayer1",
-      "price": 7.648803557133,
-      "changePct24h": 0.0161,
-      "roi7d": -0.1477,
-      "roi1m": -0.2603,
-      "roi3m": -0.208,
-      "roi1y": -0.4134,
-      "ytd": -0.3649
+      "price": 7.361770805257,
+      "changePct24h": -0.0085,
+      "roi7d": -0.1797,
+      "roi1m": -0.2881,
+      "roi3m": -0.2377,
+      "roi1y": -0.4354,
+      "ytd": -0.3887
     },
     {
       "ticker": "ssiMAG7",
-      "price": 10.878042265878,
-      "changePct24h": 0.0122,
-      "roi7d": -0.1633,
-      "roi1m": -0.2544,
-      "roi3m": -0.1749,
-      "roi1y": -0.4593,
-      "ytd": -0.382,
+      "price": 10.486798249979,
+      "changePct24h": -0.011,
+      "roi7d": -0.1934,
+      "roi1m": -0.2812,
+      "roi3m": -0.2046,
+      "roi1y": -0.4787,
+      "ytd": -0.4042,
       "constituents": [
         {
           "symbol": "solana",
@@ -732,131 +704,131 @@
     },
     {
       "ticker": "ssiSocialFi",
-      "price": 3.84209559979,
-      "changePct24h": -0.0089,
-      "roi7d": -0.1741,
-      "roi1m": -0.2932,
-      "roi3m": -0.3056,
-      "roi1y": -0.4504,
-      "ytd": -0.421
-    },
-    {
-      "ticker": "ssiDePIN",
-      "price": 1.345735412573,
-      "changePct24h": 0.0203,
-      "roi7d": -0.163,
-      "roi1m": -0.333,
-      "roi3m": -0.0804,
-      "roi1y": -0.6558,
-      "ytd": -0.4548
+      "price": 3.79470755088,
+      "changePct24h": -0.0125,
+      "roi7d": -0.1843,
+      "roi1m": -0.302,
+      "roi3m": -0.3142,
+      "roi1y": -0.4572,
+      "ytd": -0.4282
     },
     {
       "ticker": "ssiMeme",
-      "price": 5.036600553232,
-      "changePct24h": 0.0114,
-      "roi7d": -0.1662,
-      "roi1m": -0.2792,
-      "roi3m": -0.2536,
-      "roi1y": -0.6125,
-      "ytd": -0.4766
+      "price": 5.011442437907,
+      "changePct24h": 0.004,
+      "roi7d": -0.1703,
+      "roi1m": -0.2828,
+      "roi3m": -0.2573,
+      "roi1y": -0.6144,
+      "ytd": -0.4793
+    },
+    {
+      "ticker": "ssiDePIN",
+      "price": 1.266719296178,
+      "changePct24h": -0.0126,
+      "roi7d": -0.2121,
+      "roi1m": -0.3722,
+      "roi3m": -0.1344,
+      "roi1y": -0.676,
+      "ytd": -0.4868
     },
     {
       "ticker": "ssiPayFi",
-      "price": 12.644475615043,
-      "changePct24h": 0.0047,
-      "roi7d": -0.0873,
-      "roi1m": -0.26,
-      "roi3m": -0.2273,
-      "roi1y": -0.5632,
-      "ytd": -0.4837
+      "price": 12.267599604018,
+      "changePct24h": -0.0126,
+      "roi7d": -0.1145,
+      "roi1m": -0.2821,
+      "roi3m": -0.2503,
+      "roi1y": -0.5762,
+      "ytd": -0.4991
     },
     {
       "ticker": "ssiLayer2",
-      "price": 0.54582829738,
-      "changePct24h": 0.0173,
-      "roi7d": -0.148,
-      "roi1m": -0.3157,
-      "roi3m": -0.0339,
-      "roi1y": -0.6413,
-      "ytd": -0.4988
+      "price": 0.527670753685,
+      "changePct24h": -0.011,
+      "roi7d": -0.1763,
+      "roi1m": -0.3384,
+      "roi3m": -0.066,
+      "roi1y": -0.6532,
+      "ytd": -0.5155
     },
     {
       "ticker": "ssiGameFi",
-      "price": 0.696719392947,
-      "changePct24h": 0.02,
-      "roi7d": -0.1521,
-      "roi1m": -0.2584,
-      "roi3m": -0.105,
-      "roi1y": -0.6803,
-      "ytd": -0.5223
+      "price": 0.678061418127,
+      "changePct24h": 0.0102,
+      "roi7d": -0.1748,
+      "roi1m": -0.2783,
+      "roi3m": -0.1289,
+      "roi1y": -0.6889,
+      "ytd": -0.5351
     },
     {
       "ticker": "ssiNFT",
-      "price": 1.427712594373,
-      "changePct24h": 0.0003,
-      "roi7d": -0.2242,
-      "roi1m": -0.377,
-      "roi3m": -0.3262,
-      "roi1y": -0.6602,
-      "ytd": -0.5321
+      "price": 1.391926245981,
+      "changePct24h": -0.0002,
+      "roi7d": -0.2436,
+      "roi1m": -0.3926,
+      "roi3m": -0.3431,
+      "roi1y": -0.6687,
+      "ytd": -0.5438
     }
   ],
   "hotNews": [
     {
-      "id": "2126121329948307458",
-      "title": "Bluefin will discontinue perpetual contracts business on December 5, shifting focus to spot trading and RWA",
-      "summary": "Sui ecosystem decentralized exchange Bluefin tweeted that it will shift its resource focus toward spot trading, tokenization, and RWA opportunities. Bluefin Perps will cease operations at 5:00 AM Beijing Time on December",
-      "sourceLink": "https://sosovalue.com/hot/2126121329948307458?from=888001",
-      "releaseTime": 1795741599000
+      "id": "2127327864174895105",
+      "title": "Binance launches Hong Kong stock trading, supporting over 1,000 Hong Kong stocks and ETFs, with HK bStocks launching simultaneously",
+      "summary": "According to Binance's official announcement, Binance Stocks have expanded to the Hong Kong market following their listing on U.S. markets, and eligible users can now trade over 1,000 Hong Kong-listed stocks and ETFs on ",
+      "sourceLink": "https://sosovalue.com/hot/2127327864174895105?from=888001",
+      "releaseTime": 1796029515000
     },
     {
-      "id": "2126112682413088770",
-      "title": "Japan is considering implementing a cooling-off period for transfers from newly created exchange accounts to self-custody wallets",
-      "summary": "The Japan Financial Services Agency (FSA), in a discussion paper released on November 26, is considering imposing a “cooling-off period” (waiting period) for transfers from newly created exchange accounts to users’ perso",
-      "sourceLink": "https://sosovalue.com/hot/2126112682413088770?from=888001",
-      "releaseTime": 1795739245000
+      "id": "2127342144410357762",
+      "title": "The French Senate passed the first part of the 2027 budget bill: it proposes increasing fines for crypto platforms to €50 thousand",
+      "summary": "The French Senate passed the first part of the 2027 budget on Sunday, which includes a proposed provision: fines for institutions such as cryptocurrency asset service providers refusing to provide information requested b",
+      "sourceLink": "https://sosovalue.com/hot/2127342144410357762?from=888001",
+      "releaseTime": 1796032729000
     },
     {
-      "id": "2125990761482641410",
-      "title": "Strategy's NAV ratio has dropped to a historical low, with JPMorgan stating it signals 'surrender selling' in the Bitcoin market\n",
-      "summary": "JPMorgan analysts said that Strategy's valuation relative to the value of its held Bitcoin has recently dropped to approximately 0.88 times, below the previous low point set in late June, signaling a 'surrender sell-off'",
-      "sourceLink": "https://sosovalue.com/hot/2125990761482641410?from=888001",
-      "releaseTime": 1795710358000
+      "id": "2127207257706016769",
+      "title": "Data: Bitcoin spot ETF saw net outflows of $1.64 billion last week",
+      "summary": "According to SoSoValue data, spot Bitcoin ETFs had net outflows of $1.64 billion last week, marking a fifth consecutive week of net outflows. In the same week, spot Ether ETFs had net outflows of $286.8 million.\n\n[ChainC",
+      "sourceLink": "https://sosovalue.com/hot/2127207257706016769?from=888001",
+      "releaseTime": 1796000602000
     },
     {
-      "id": "2126107696920997889",
-      "title": "Data: 1,000 BTC transferred from Kraken to Abraxas Capital",
-      "summary": "Whale Alert data shows that 1,000 BTC was transferred from Kraken to Abraxas Capital, for approximately $60.492 million.\n\n[ChainCatcher]",
-      "sourceLink": "https://sosovalue.com/hot/2126107696920997889?from=888001",
-      "releaseTime": 1795738478000
+      "id": "2127268835203223554",
+      "title": "Two dormant addresses woke up after 2 years, depositing 4,652 ETH into Coinbase",
+      "summary": "Two dormant wallet addresses, inactive for two years, have awakened and deposited a total of 4,652 ETH into Coinbase, worth approximately $7.79 million.\n\n[ForesightNews]",
+      "sourceLink": "https://sosovalue.com/hot/2127268835203223554?from=888001",
+      "releaseTime": 1796015242000
     },
     {
-      "id": "2126101402910416898",
-      "title": "Arthur Hayes: If the Fed does not turn dovish before the quiet period, the crypto market may face a sell-off this weekend",
-      "summary": "Arthur Hayes posted a warning saying that if the Federal Reserve does not issue dovish remarks shifting policy before close of business on Friday Eastern Time (that is, before the start of the FOMC blackout period), the ",
-      "sourceLink": "https://sosovalue.com/hot/2126101402910416898?from=888001",
-      "releaseTime": 1795737345000
+      "id": "2127268119208484866",
+      "title": "Latin American crypto exchange Buda suffered a cyberattack, with approximately 190 thousand people's personal information exposed\n",
+      "summary": "Latin American crypto exchange Buda.com confirmed it suffered a cyberattack, with personal and billing information of approximately 190,000 users from Chile, Colombia, and Peru exposed, including names, ID numbers, and f",
+      "sourceLink": "https://sosovalue.com/hot/2127268119208484866?from=888001",
+      "releaseTime": 1796001170000
     },
     {
-      "id": "2126085726812463105",
-      "title": "Fluid suspended DEX token swap functionality for security maintenance after the latest security review",
-      "summary": "DeFi protocol Fluid stated on November 26 that after completing its latest security review called \"Mythos 5.2\", it has temporarily suspended token swap functionality on its decentralized exchange to perform security main",
-      "sourceLink": "https://sosovalue.com/hot/2126085726812463105?from=888001",
-      "releaseTime": 1795738111000
+      "id": "2127387907322765313",
+      "title": "Sberbank and T-Bank launch crypto wallets in mobile apps",
+      "summary": "Sberbank, the Russian Federation's largest bank, has launched a crypto wallet within its mobile app Sberbank Online, allowing users to buy and sell digital currencies and transfer them to external crypto wallets where le",
+      "sourceLink": "https://sosovalue.com/hot/2127387907322765313?from=888001",
+      "releaseTime": 1796043345000
     },
     {
-      "id": "2126005779624321025",
-      "title": "Cryptio was attacked externally, and the API keys of custodial institutions and exchanges connected to the platform may have been affected\n",
-      "summary": "Cryptio was attacked externally, and the API keys of custodial institutions and exchanges connected to the platform may have been affected.\n\n[Odaily]",
-      "sourceLink": "https://sosovalue.com/hot/2126005779624321025?from=888001",
-      "releaseTime": 1795734883000
+      "id": "2127359990687338497",
+      "title": "Related virtual currency fund transfer activities will be included under regulation, and the State Council announced the \"Regulations on the Prevention and Control of Cross-border Gambling\"\n",
+      "summary": "Premier Li Qiang of the State Council recently signed a State Council order promulgating the Regulations on the Prevention and Control of Cross-Border Gambling, and the regulations will come into force on January 1, 2027",
+      "sourceLink": "https://sosovalue.com/hot/2127359990687338497?from=888001",
+      "releaseTime": 1796036956000
     },
     {
-      "id": "2126029415398334466",
-      "title": "Researchers demonstrate privacy vulnerability in Bitcoin Core wallet",
-      "summary": "A researcher demonstrated a privacy vulnerability in the Bitcoin Core wallet. In a controlled simulation, the vulnerability was able to link Bitcoin addresses to their associated nodes with 100% accuracy.\n\nThe above stat",
-      "sourceLink": "https://sosovalue.com/hot/2126029415398334466?from=888001",
-      "releaseTime": 1795719472000
+      "id": "2127390459980374017",
+      "title": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+      "summary": "Strategy (MSTR) bought 1,195 BTC for $71.5 million last week at an average price of $59,842 per bitcoin, bringing its total holdings to 852,500 BTC bought for about $64.3 billion at an average $75,424 per coin. That repr",
+      "sourceLink": "https://sosovalue.com/hot/2127390459980374017?from=888001",
+      "releaseTime": 1796044178000
     }
   ],
   "treasuries": [

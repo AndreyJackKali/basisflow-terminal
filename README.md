@@ -1,15 +1,28 @@
-# BasisFlow Terminal (v1.6.0)
+# BasisFlow Terminal (v2.0.0)
 
-**Institutional Funding-Basis, 500ms Live WebSocket L2 Microstructure, Carry-Trade & Liquidation Stress Engine, Delta-Neutral Hedge Builder, Empirical Bootstrap Monte Carlo Risk Desk, 60-Second Guided Judge Tour & Live SoSoValue OpenAPI v1 Intelligence**  
-Built for **SoSoValue × ValueChain × SoDEX WaveHack (Wave 3)**
+**Multi-Venue Funding Arbitrage Matrix, $10k/$50k/$250k L2 Orderbook Slippage Curve Analyzer, Multi-Leg Delta-Neutral Portfolio Hedge & Liquidation Stress Engine, 500ms Live WebSocket Microstructure, 60-Second Guided Judge Tour & Live SoSoValue OpenAPI v1 Intelligence**  
+Built for **SoSoValue × ValueChain × SoDEX WaveHack (Wave 4)**
 
-- **Live Terminal (Zero-Auth, Loads Real SoDEX Mainnet + 500ms WS L2 + Live Verified SoSoValue Snapshot Immediately):** https://andreyjackkali.github.io/basisflow-terminal/
+- **Live Terminal (Zero-Auth, Loads Real SoDEX Mainnet + 500ms WS L2 + Cross-Venue Funding + Live Verified SoSoValue Snapshot Immediately):** https://andreyjackkali.github.io/basisflow-terminal/
 - **Judge Presentation & Architecture Brief (24/24 Endpoints + Zero-Leak Diagram + Benchmarks):** https://andreyjackkali.github.io/basisflow-terminal/judge-brief.html
 - **Interactive 8-Slide Pitch Deck:** https://andreyjackkali.github.io/basisflow-terminal/deck.html
 - **60s Narrated HD Walkthrough Video:** https://andreyjackkali.github.io/basisflow-terminal/demo.mp4 (and [`docs/demo.mp4`](docs/demo.mp4))
 - **Repository:** https://github.com/AndreyJackKali/basisflow-terminal
 
 ![BasisFlow Terminal Live Preview](docs/preview.png)
+
+---
+
+## What's New in v2.0.0 (Wave 4 Release)
+
+1. **Multi-Venue Funding Arbitrage Matrix & Real-Time Alert Engine (`Tab 5`, `src/lib/v2Analytics.ts`, `src/lib/externalVenues.ts`):**
+   - Zero-auth public adapters streaming annualized funding across **Hyperliquid (1h)**, **Binance Futures (8h)**, **Bybit Linear (8h)**, and **OKX Swaps (8h)** side-by-side with **SoDEX Perps & SoDEX Spot-Perp Basis**, with strict per-venue `LIVE` vs `FALLBACK` honesty badges.
+   - Automatically computes optimal cross-venue `SHORT Venue A / LONG Venue B` legs, deducts configurable Maker/Taker round-trip fees amortized over user-defined holding days, and triggers custom threshold alerts (`ACTIONABLE` / `WATCH`).
+2. **SoDEX L2 Orderbook Depth & Multi-Size Slippage Curve Analyzer (`Tab 2`, `src/components/DepthSlippageAnalyzerCard.tsx`):**
+   - Exact L2 book sweep across **`$10k / $50k / $250k`** clips (BUY & SELL slippage bps, fill ratio %, levels consumed, round-trip impact bps), rendered as a live SVG slippage curve alongside ±25/±50 bps cumulative depth, bid/ask imbalance gauge, and deterministic `0–100` Liquidity Health Score (`INSTITUTIONAL` / `TRADABLE` / `CAUTIOUS` / `THIN`).
+3. **Multi-Leg Delta-Neutral Portfolio Hedge & Liquidation Stress Simulator (`Tab 5`):**
+   - Multi-leg Spot + Perp builder computing aggregate net carry APR, ROE, residual delta, weakest-leg liquidation buffer, **7d & 30d Funding-Flip Drawdown (`1.0x / 0.5x / 0.0x / -1.0x / -2.0x`)**, **±15% / ±25% Spot Shock margin checks**, and **1-click JSON + RFC-4180 CSV execution plan export**.
+4. **Expanded Verification Suite:** **`45 / 45`** deterministic Vitest unit, math, stress & zero-secret tests passing (`npm test`), zero-error `tsc -b && vite build`, and refreshed **24/24 SoSoValue OpenAPI v1** verified snapshot.
 
 ---
 

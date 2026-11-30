@@ -5,6 +5,7 @@ import {
   Compass,
   Cpu,
   FileText,
+  Globe,
   KeyRound,
   PlayCircle,
   Presentation,
@@ -54,8 +55,11 @@ import { ExecutionTab } from './components/ExecutionTab';
 import { SoSoValueTab } from './components/SoSoValueTab';
 import { ApiConsoleDrawer } from './components/ApiConsoleDrawer';
 import { JUDGE_TOUR_STEPS, JudgeTourOverlay } from './components/JudgeTourOverlay';
+import { V2ArbPortfolioTab } from './components/V2ArbPortfolioTab';
+import { fetchMultiVenueFundingQuotes } from './lib/externalVenues';
+import type { ExternalVenueFundingQuote, ExternalVenueName } from './lib/v2Analytics';
 
-type TabKey = 'scanner' | 'microstructure' | 'execution' | 'sosovalue';
+type TabKey = 'scanner' | 'microstructure' | 'execution' | 'sosovalue' | 'arb-lab';
 
 const STORAGE_TRADES_KEY = 'basisflow_paper_trades_v1';
 
@@ -94,6 +98,16 @@ export default function App() {
   const [rpcStatus, setRpcStatus] = useState<DataBadgeState>('LOADING');
   const [vcTelemetry, setVcTelemetry] = useState<ValueChainTelemetry | null>(null);
   const [loadingMarkets, setLoadingMarkets] = useState(false);
+
+  // v2.0 Multi-Venue External Funding State (Hyperliquid, Binance, Bybit, OKX)
+  const [externalQuotes, setExternalQuotes] = useState<ExternalVenueFundingQuote[]>([]);
+  const [venueStatus, setVenueStatus] = useState<Record<ExternalVenueName, 'LIVE' | 'FALLBACK'>>({
+    Hyperliquid: 'FALLBACK',
+    Binance: 'FALLBACK',
+    Bybit: 'FALLBACK',
+    OKX: 'FALLBACK',
+  });
+  const [loadingVenues, setLoadingVenues] = useState(false);
 
   // Microstructure & Live WebSocket state
   const [selectedSymbol, setSelectedSymbol] = useState<string>('BTC-USD');
@@ -301,9 +315,23 @@ export default function App() {
     [sosoKey, pushLog],
   );
 
+  const loadExternalVenues = useCallback(async () => {
+    setLoadingVenues(true);
+    const res = await fetchMultiVenueFundingQuotes(pushLog);
+    setExternalQuotes(res.quotes);
+    setVenueStatus(res.venueStatus);
+    setLoadingVenues(false);
+  }, [pushLog]);
+
   useEffect(() => {
     handleLoadSoSoSnapshot();
   }, [handleLoadSoSoSnapshot]);
+
+  useEffect(() => {
+    loadExternalVenues();
+    const id = window.setInterval(loadExternalVenues, 60_000);
+    return () => window.clearInterval(id);
+  }, [loadExternalVenues]);
 
   useEffect(() => {
     loadGlobalData();
@@ -526,7 +554,7 @@ export default function App() {
                   BasisFlow Terminal
                 </h1>
                 <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/35">
-                  v1.6.0
+                  v2.0.0
                 </span>
                 <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">
                   SoDEX + ValueChain + SoSoValue
@@ -638,6 +666,7 @@ export default function App() {
                 ['microstructure', '2. L2 Microstructure', BarChart3],
                 ['execution', '3. Risk & Execution Desk', ShieldCheck],
                 ['sosovalue', '4. SoSoValue ETF & SSI', KeyRound],
+                ['arb-lab', '5. v2.0 Arb & Portfolio Lab', Globe],
               ] as const
             ).map(([key, label, Icon]) => (
               <button
@@ -777,6 +806,20 @@ export default function App() {
             onSelectMarketForExecution={(sym) => {
               setSelectedSymbol(sym);
               setActiveTab('execution');
+            }}
+          />
+        )}
+
+        {activeTab === 'arb-lab' && (
+          <V2ArbPortfolioTab
+            markets={markets}
+            externalQuotes={externalQuotes}
+            venueStatus={venueStatus}
+            loadingVenues={loadingVenues}
+            onRefreshVenues={loadExternalVenues}
+            onInspectSymbol={(sym) => {
+              setSelectedSymbol(sym);
+              setActiveTab('microstructure');
             }}
           />
         )}
