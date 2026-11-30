@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BasisFlow Terminal v1.6.0 — Judge Presentation &amp; Architecture Brief (SoSoValue Wave 3)</title>
+  <title>BasisFlow Terminal v2.0.0 — Judge Presentation &amp; Architecture Brief (SoSoValue Wave 4)</title>
   <style>
     :root {
       --bg: #070b12;
@@ -121,7 +121,7 @@
       <div class="brand">
         <div class="logo mono">BF</div>
         <span>BasisFlow Terminal</span>
-        <span class="pill mono">v1.6.0 · Judge Brief</span>
+        <span class="pill mono">v2.0.0 · Wave 4 Judge Brief</span>
       </div>
       <nav class="nav-btns mono">
         <a href="./" class="primary">Launch Live Terminal</a>
@@ -135,10 +135,10 @@
   <main>
     <!-- Hero -->
     <section class="hero">
-      <div class="eyebrow mono">AKINDO · SoSoValue × ValueChain × SoDEX WaveHack (Wave 3)</div>
-      <h1>Institutional Basis, Carry Stress-Testing &amp; 24/24 SoSoValue OpenAPI Intelligence</h1>
+      <div class="eyebrow mono">AKINDO · SoSoValue × ValueChain × SoDEX WaveHack (Wave 4 · v2.0.0)</div>
+      <h1>Multi-Venue Funding Arb, L2 Slippage Curves, Portfolio Stress &amp; 24/24 SoSoValue OpenAPI Intelligence</h1>
       <p class="lead">
-        BasisFlow Terminal is a zero-auth, client-side institutional trading desk uniting <strong>live SoDEX Mainnet/Testnet REST + 500ms WebSocket L2 orderbooks</strong>, <strong>ValueChain L1 RPC telemetry</strong>, and <strong>24 verified SoSoValue OpenAPI v1 endpoints</strong> into deterministic funding-carry analytics, liquidation stress testing, fail-closed risk gates, and reproducible JSON/CSV audit exports.
+        BasisFlow Terminal is a zero-auth, client-side institutional trading desk uniting <strong>live SoDEX Mainnet/Testnet REST + 500ms WebSocket L2 orderbooks</strong>, <strong>cross-venue funding adapters (Hyperliquid, Binance, Bybit, OKX)</strong>, <strong>ValueChain L1 RPC telemetry</strong>, and <strong>24 verified SoSoValue OpenAPI v1 endpoints</strong> into deterministic funding-carry analytics, multi-leg liquidation stress testing, fail-closed risk gates, and reproducible JSON/CSV audit exports.
       </p>
 
       <div class="kpi-grid">
@@ -147,35 +147,35 @@
           <div class="kpi-lbl">Verified SoSoValue OpenAPI v1 endpoints (zero credentials bundled)</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-val cyan mono">107 + 48</div>
-          <div class="kpi-lbl">Live SoDEX Perps &amp; Spot markets joined with 500ms WS L2 depth</div>
+          <div class="kpi-val cyan mono">5 Venues</div>
+          <div class="kpi-lbl">SoDEX (107 Perps + 48 Spot) vs Hyperliquid, Binance, Bybit &amp; OKX</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-val amber mono">$1M / 1500bps</div>
-          <div class="kpi-lbl">THIN BOOK &amp; STALE SPOT institutional data-quality guardrails</div>
+          <div class="kpi-val amber mono">$10k–$250k</div>
+          <div class="kpi-lbl">Live L2 slippage sweep + $1M THIN BOOK &amp; 1500bps STALE SPOT guards</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-val indigo mono">37 / 37</div>
-          <div class="kpi-lbl">Vitest unit, stress-math, schema &amp; zero-secret regression tests</div>
+          <div class="kpi-val indigo mono">45 / 45</div>
+          <div class="kpi-lbl">Vitest unit, cross-venue arb, L2 sweep, portfolio stress &amp; zero-secret tests</div>
         </div>
       </div>
     </section>
 
-    <!-- What's New in v1.6.0 -->
+    <!-- What's New in v2.0.0 -->
     <section class="section">
-      <h2>What Judges Can Verify in 60 Seconds (v1.6.0 Highlights)</h2>
+      <h2>What's New in v2.0.0 — Wave 4 Highlights (Verify in 60 Seconds)</h2>
       <div class="grid-3">
         <div class="card">
-          <h3 class="mono">1. 1-Click 60s Guided Judge Tour</h3>
-          <p>Click <strong>"60s Judge Tour"</strong> in the live terminal top bar to step automatically across Tab 4 (ETF &amp; SSI Regime), Tab 3 (Carry Stress Simulator), Tab 1 (Data-Quality Guards), and 1-click JSON/CSV ticket exports.</p>
+          <h3 class="mono">1. Multi-Venue Funding Arb Matrix (Tab 5)</h3>
+          <p>Compares live zero-auth annualized funding across <strong>Hyperliquid (1h), Binance (8h), Bybit (8h), OKX (8h)</strong> and <strong>SoDEX</strong> with per-venue <code>LIVE</code>/<code>FALLBACK</code> badges, optimal <code>SHORT/LONG</code> leg selection, maker/taker amortization, and <code>ACTIONABLE</code>/<code>WATCH</code> threshold alerts.</p>
         </div>
         <div class="card">
-          <h3 class="mono">2. Institutional Carry &amp; Liquidation Stress Engine</h3>
-          <p>Select BTC/ETH/SOL/XRP or any SoDEX perp, set notional, leverage, horizon, fee/slippage bps, borrow drag, and funding decay → computes Net APY, break-even days, live liquidation buffer, 5-tier funding-flip sensitivity, and live SoSoValue ETF confirmation.</p>
+          <h3 class="mono">2. L2 Depth &amp; Slippage Curve Analyzer (Tab 2)</h3>
+          <p>Exact L2 book sweep across <strong>$10k / $50k / $250k</strong> clips (BUY &amp; SELL slippage bps, fill ratio %, levels consumed, round-trip impact bps), live SVG slippage curve, ±25/±50 bps depth, imbalance gauge, and <code>0–100</code> Liquidity Health Score.</p>
         </div>
         <div class="card">
-          <h3 class="mono">3. Data-Quality Guard &amp; Zero-Leak Architecture</h3>
-          <p>Filters out mirage yields (<code>THIN BOOK &lt; $1M</code> capped at conviction 55; <code>STALE SPOT &gt; 1,500 bps</code> excluded from basis arb) and enforces automated Vitest secret-leak assertions on the bundled snapshot.</p>
+          <h3 class="mono">3. Multi-Leg Portfolio Hedge &amp; Stress Desk (Tab 5)</h3>
+          <p>Multi-leg Spot + Perp builder computing aggregate carry APR, ROE, residual delta, weakest-leg liquidation buffer, <strong>7d/30d Funding-Flip Drawdown</strong> (<code>1.0x → -2.0x</code>), <strong>±15% / ±25% Spot Shock</strong> margin checks, and 1-click JSON/CSV execution exports.</p>
         </div>
       </div>
     </section>
@@ -302,7 +302,7 @@
         <div class="card">
           <h3 class="mono">Reproducible Verification Benchmarks</h3>
           <ul>
-            <li><strong>Unit &amp; Regression Tests:</strong> <code>npm test</code> runs 37+ Vitest tests in ~1s covering carry math, liquidation stress, Monte Carlo VaR/CVaR, WS parsing, ETF Z-scores, snapshot schema integrity, and zero-secret leak assertions.</li>
+            <li><strong>Unit &amp; Regression Tests:</strong> <code>npm test</code> runs 45/45 Vitest tests in ~1s covering cross-venue funding arb, $10k/$50k/$250k L2 slippage sweeps, multi-leg portfolio stress, Monte Carlo VaR/CVaR, WS parsing, ETF Z-scores, snapshot schema integrity, and zero-secret leak assertions.</li>
             <li><strong>Live Connectivity Probes:</strong> <code>npm run verify:sodex</code> verifies 14/14 SoDEX REST, ValueChain RPC &amp; 500ms WS endpoints; <code>npm run verify:soso</code> verifies SoSoValue OpenAPI v1 contracts.</li>
             <li><strong>Strict Secret Hygiene:</strong> Zero API keys in source, snapshot, or <code>dist/</code>; verified via automated regex regression tests and pre-release grep scan.</li>
           </ul>
@@ -310,14 +310,14 @@
       </div>
 
       <pre class="mono">npm install
-npm test                # 37+ deterministic Vitest tests (including carry stress &amp; zero-secret snapshot audit)
+npm test                # 45/45 deterministic Vitest tests (including v2.0 arb/slippage/portfolio stress &amp; zero-secret audit)
 npm run verify:sodex    # 14/14 live SoDEX Mainnet REST, ValueChain L1 RPC &amp; 500ms WS probes
 npm run build           # TypeScript strict check + Vite production bundle</pre>
     </section>
   </main>
 
   <footer class="mono">
-    BasisFlow Terminal v1.6.0 · Built for SoSoValue × ValueChain × SoDEX WaveHack (Wave 3) · Non-Custodial Analytics
+    BasisFlow Terminal v2.0.0 · Built for SoSoValue × ValueChain × SoDEX WaveHack (Wave 4) · Non-Custodial Analytics
   </footer>
 </body>
 </html>
